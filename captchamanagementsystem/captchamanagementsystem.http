@@ -1,0 +1,6 @@
+@captchamanagementsystem_HostAddress = http://localhost:5195
+
+GET {{captchamanagementsystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
